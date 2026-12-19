@@ -13,8 +13,8 @@ Read references at the point their branch is reached. A larger library is not a 
 | Comparing candidate patterns | [pattern selection](pattern-selection.md) | Requirement-to-decision record, not a catalog |
 | Review, including required review before plan | [review method](review-method.md), [report contract](review-report.md) | Two independent verdicts, evidence, calibrated findings |
 | Interactive requirements/design exploration | [question rounds](question-rounds.md) | Dependency-aware rounds, alternatives, builder check |
-| Detailed implementation handoff | [planning method](planning-method.md) | File/interface/task decomposition and self-review |
-| A handoff needs a concrete level-of-detail example | [planning example](planning-example.md) | Exact test/signature/commands without a full implementation |
+| Detailed implementation handoff | [planning method](planning-method.md) | [Starting evidence](plan-investigation.md), decisions and [task format](plan-template.md) |
+| A handoff needs a concrete level-of-detail example | [worked plans](plan-examples.md) | Exact test/signature/commands without a full implementation |
 | New/adapted file tree | [fictional project tree](project-tree.md) | Responsibilities and dependency rules, not copied scaffolding |
 | Loader/tool names or unavailable capability | [host tools](host-tools.md) | Native supported action or explicit limitation |
 

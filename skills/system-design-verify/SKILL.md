@@ -2,7 +2,7 @@
 name: system-design-verify
 description: Use for an explicit two-agent GitHub PR verification, including re-review after executor fixes.
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Independent GitHub verification

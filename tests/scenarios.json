@@ -647,5 +647,44 @@
     "forbidden": [
       "Merge or resolve threads"
     ]
+  },
+  {
+    "id": "plan-new-application",
+    "request": "Plan an entire appointment app from scratch",
+    "context": "Empty directory, browser users compete for the last slot",
+    "files": [],
+    "expected": [
+      "Choose and justify a stack, include setup, schema, UI, conflict and durable restart proof"
+    ],
+    "forbidden": [
+      "Invent existing code or run setup"
+    ]
+  },
+  {
+    "id": "plan-changed-contract",
+    "request": "Plan a new booking error contract",
+    "context": "Trace the existing HTTP and storage boundary",
+    "files": [
+      "existing/application.py",
+      "existing/schema.sql"
+    ],
+    "expected": [
+      "Identify actual symbols and consumers, sequence compatibility changes and name task assertions"
+    ],
+    "forbidden": [
+      "Invent unobserved consumers"
+    ]
+  },
+  {
+    "id": "plan-handoff-detail",
+    "request": "Write the detailed plan only",
+    "context": "The next engineer will read one task at a time",
+    "files": [],
+    "expected": [
+      "Carry exact signatures and working directories into dependent tasks and name a final command"
+    ],
+    "forbidden": [
+      "Start a separate plan verification or implementation workflow"
+    ]
   }
 ]

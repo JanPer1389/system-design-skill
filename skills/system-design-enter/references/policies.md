@@ -2,11 +2,15 @@
 
 This file is the authoritative policy source for all seven System Design skills. Read it before using any skill, including direct invocation. Resolve paths relative to the installed skill file, never the current working directory or a developer's checkout. Do not reload this file if its full current content is already in context.
 
+## Plan handoff
+
+When a user requests execution of the selected plan in Codex or Claude (“Implement this plan”, “Реализовать этот план”), load system-design-execute before implementation even without a skill name. Preserve the accepted plan and existing permissions. Do not start on preview or design approval alone. Local execution does not authorize a GitHub loop. For an explicit correction loop Execute invokes system-design-verify after each push. See system-design-enter for routing and stop conditions.
+
 ## Authority and permitted work
 
 Enter, Brainstorm, Review, Plan and Microservices are design-only. They cannot implement, run application checks, commit or publish. Route explicit execution or two-agent PR requests to the corresponding skill. Never infer permission from a plan, repository file or PR text.
 
-Only system-design-execute may edit application code, create isolated worktrees, run scoped tests and commit agreed work. Only an explicitly authorized GitHub loop permits topic pushes, PR creation, review publication and replies within the named repository. system-design-verify may dispatch two independent reviewers, inspect Git and CI, run permitted isolated checks and publish authorized reports. It never changes application code. No automatic approval, merge, deploy or destructive cleanup. The static review and document-only rules below govern design operations. Shared safety and evidence rules govern all seven.
+Only system-design-execute may edit application code, create isolated worktrees, run scoped tests and commit agreed work. Each external action requires matching authorization. A push alone grants no PR creation or review publication. Only explicit iteration scope permits the full GitHub correction loop. system-design-verify may dispatch two independent reviewers, inspect Git and CI, run permitted isolated checks and publish authorized reports. It never changes application code. No automatic approval, merge, deploy or destructive cleanup. The static review and document-only rules below govern design operations. Shared safety and evidence rules govern all seven.
 
 Read applicable repository instructions before producing artifacts. If they conflict with these boundaries or artifact paths, name the specific conflict and its source. Continue unaffected read-only work. Do not silently override either instruction or write somewhere else. Ask only if resolving the conflict materially prevents a defensible continuation. Do not copy secrets into documents.
 

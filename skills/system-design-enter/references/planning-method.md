@@ -90,22 +90,12 @@ For affected changing operations establish:
 
 Distribute these decisions to owning tasks and their tests; do not repeat generic idempotency advice without a concrete operation. Keep authoritative invariants local where possible. Outbox/Inbox/Saga require a justified mechanism; consult the microservices specialization only when needed.
 
-## Phase 7 — Self-review as the recipient
+## Phase 7 — Deliver the working path
 
-Read the source requirements again, then the completed plan:
-
-1. **Coverage and target quality:** independently challenge the proposed target, not just its fidelity to the author. Trace every scoped requirement through the system map, target decision/contract, owning task and acceptance check. Check that justified tool/architecture improvements are carried into tasks and constraints are respected. Add missing tasks or explicitly record an unresolved blocker.
-2. **Step scan:** every step decides a checkable action; remove vague placeholders and routine full bodies that decide nothing further.
-3. **Type consistency:** compare signatures, property names, values and errors across task boundaries. Verify each referenced symbol/fixture is existing or assigned to a task.
-4. **Review focus:** every material failure/input class has an owning check; distinguish planned coverage from existing test evidence.
-5. **Consistency/evolution:** examine repeats, concurrency, migrations, compatibility and failure recovery across tasks, not only within each one.
-6. **Dependency/conflict scan:** verify order, independent tasks and files that must not be edited concurrently.
-7. **Proportion:** keep enough detail for an unambiguous implementation without turning the plan into the full program.
-
-Correct supported issues in the document before handoff. If a material product decision is missing, surface that decision; a polished plan cannot conceal it. Completion: source coverage is traceable and a recipient can implement without inventing consequential choices.
+Write the [plan template](plan-template.md) in the user's language. Preserve the machine-readable Task headings. Put setup before the first command that depends on it. End with a path from clean checkout through installation, configuration, data setup and launch to a visible result. Include a failure example, how to distinguish it from startup failure, and how to stop or recover. Assign this integration work to a numbered task, including a test that crosses real component boundaries. Describe required evidence as expected outcomes. Do not execute commands or verify the plan as a separate activity.
 
 ## Handoff and red flags
 
-Show the substantive plan to the user through an available native plan presentation or chat, from the system map and target decisions down to all implementation tasks and checks. Do not return only a link, outline or executive summary. Plan Mode is not required; do not pretend to switch modes. Save the same plan in the shared directory when permitted, link the copy and state any save failure. Split into coherent numbered parts and continue delivery if output limits require it. Respect explicit presentation preferences. State remaining assumptions/limitations and stop planning. Preserve an already specified execution process, but do not automatically assign agents, worktrees, commits, deployment or an implementation skill.
+Show the substantive plan to the user through an available native plan presentation or chat, from the system map and target decisions down to all implementation tasks and checks. Do not return only a link, outline or executive summary. Plan Mode is not required; do not pretend to switch modes. Save the same plan in the shared directory when permitted, link the copy and state any save failure. Split into coherent numbered parts and continue delivery if output limits require it. Respect explicit presentation preferences. State remaining assumptions/limitations and stop planning. Preserve the requested execution process. Include scoped commit instructions as future steps unless excluded. The conditional Execute handoff grants no permissions. Never dispatch implementers, create worktrees, commit or deploy during planning.
 
 Red flags: a file link replacing the delivered plan; a system diagram unconnected to tasks; unquestioned adoption of a suggested architecture; asking the user to choose SDKs; invented file locations; types/fixtures no task defines; commands without expected results; future checks called passing; every noun becoming a module/service; shared-file conflicts ignored; TDD applied against an explicit override; a plan longer mainly because it contains routine application bodies. Correct the responsible phase rather than restart the whole pipeline.

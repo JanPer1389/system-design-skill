@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.7.0
+
+- Added distinct greenfield and existing-system investigation paths, application-level task and contract guidance and six worked plans. Planning ends at handoff without a separate plan verification phase. Documented the Git baseline for new projects.
+
+## 0.6.1
+
+- Route accepted Plan implementation requests to Execute and distinguish local, push-only, review-only and iterative GitHub scopes.
+
 ## 0.6.0
 
 - Added explicit inline execution and dual GitHub PR verification. Design-only permissions remain unchanged.

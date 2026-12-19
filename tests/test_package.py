@@ -60,6 +60,9 @@ class DistributionTests(unittest.TestCase):
                     "planning-method.md", "planning-example.md", "question-rounds.md", "methodology.md",
                     "stack-assessment.md", "diagrams.md"}
         refs = ROOT / "skills/system-design-enter/references"
+        subjects.update({"plan-template.md", "plan-investigation.md", "plan-examples.md"})
+        subjects.update("examples/" + topic + ".md" for topic in (
+            "authentication", "worker", "monolith", "microservices", "migration", "offline-app"))
         subjects.update({"frontend/architecture.md", "frontend/assessment.md"})
         for skill in (ROOT / "skills").glob("*/SKILL.md"):
             self.assertIn("frontend/architecture.md", skill.read_text(encoding="utf-8"))

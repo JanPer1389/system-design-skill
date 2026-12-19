@@ -96,3 +96,16 @@ test('Pi reinjects on every transient context and preserves compaction summary',
   }
   assert.equal(original.length,2);
 });
+
+test('Plan handoff is discoverable and included in Claude session context', () => {
+  const run = spawnSync(process.execPath, [root + 'hooks/session-start.cjs','--host','claude'], {encoding:'utf8'});
+  const context = JSON.parse(run.stdout).hookSpecificOutput.additionalContext;
+  for (const label of ['Implement this plan', 'Реализовать этот план']) {
+    assert.ok(context.includes(label));
+    for (const id of ['enter', 'execute']) {
+      const skill = readFileSync(root + 'skills/system-design-' + id + '/SKILL.md','utf8');
+      assert.ok(skill.split('metadata:')[0].includes(label));
+    }
+  }
+  assert.match(context, /Local execution does not authorize a GitHub loop/);
+});

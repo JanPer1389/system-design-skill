@@ -144,3 +144,19 @@ For a release, update the version, add release notes, run both checks, then comm
 ## Frontend architecture
 
 All seven skills prefer [Feature-Sliced Design](skills/system-design-enter/references/frontend/architecture.md) for frontend work. Ask for a [static conformance review or staged migration](skills/system-design-enter/references/frontend/assessment.md). Established alternatives can be retained with reasons. Backend-only tasks skip this workflow.
+
+## Codex and Claude Plan handoff
+
+Claude SessionStart includes the shared handoff rules. Codex uses skill discovery with no button interceptor. For projects that require explicit routing, include this instruction in AGENTS.md or CLAUDE.md:
+
+> When the user selects Implement this plan or Реализовать этот план, load system-design-execute before editing. If unavailable, report the missing skill. Follow system-design-enter for scope and loop decisions. Run system-design-verify after each push only when the GitHub correction loop is authorized.
+
+Example: “Implement this plan locally” ends at the test report. “Implement it, push the topic branch, open a PR, publish both reviews and reply after fixes until clean” enables the [full loop](skills/system-design-enter/SKILL.md).
+
+## Planning an application
+
+Ask system-design-plan for a full application from an empty directory or a change grounded in existing code. The [investigation guide](skills/system-design-enter/references/plan-investigation.md) distinguishes those cases. The [format](skills/system-design-enter/references/plan-template.md) maps user journeys to decisions, files, dependencies, tasks and expected outcomes. The [example library](skills/system-design-enter/references/plan-examples.md) includes a modular monolith, distributed services, permissions, background work, an offline client and a rolling migration.
+
+Example request: “Plan a booking app from an empty folder. Visitors can view open slots and book one. Two simultaneous visitors must never both win the last slot. Include local startup, UI recovery from conflicts and a reproducible end-to-end scenario.”
+
+Planning only reads the relevant example. It does not launch a plan-verification pass. The test instructions are for future implementation. See the [upgrade plan](docs/planning-upgrade.md).
