@@ -2,7 +2,7 @@
 name: system-design-enter
 description: Use when a system architecture request needs routing between requirements discussion, review and implementation planning.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Enter System Design
@@ -10,6 +10,8 @@ metadata:
 **Core principle:** choose the requested outcome from evidence, not a mandatory pipeline. Read [shared policies](references/policies.md) and [the operating method](references/methodology.md). Conceptual name: `system-design:enter`; portable ID: `system-design-enter`.
 
 ## Route once, then continue
+
+For explicit implementation of an agreed plan load [Execute](../system-design-execute/SKILL.md). For explicit two-reviewer PR checks load [Verify](../system-design-verify/SKILL.md). Hand off directly and stop routing. Otherwise use the design routes below.
 
 1. **Establish the brief.** Read the request, available decisions and repository rules. Identify the requested artifact and scope. Completion: you can state what the user needs answered.
 2. **Classify the evidence.** Prompt-first means a business request, possibly no code; code-first means partial implementation; existing project means substantial implementation. Name actual sources/limits. These are contexts, not stages.

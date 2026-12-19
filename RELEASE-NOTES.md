@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.6.0
+
+- Added explicit inline execution and dual GitHub PR verification. Design-only permissions remain unchanged.
+
 ## 0.5.0
 
 - Added frontend routing, Pages First design, static FSD review, migration handoffs and service integration analysis.

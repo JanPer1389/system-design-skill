@@ -31,6 +31,16 @@
       "field": "metadata.version"
     },
     {
+      "path": "skills/system-design-execute/SKILL.md",
+      "format": "skill",
+      "field": "metadata.version"
+    },
+    {
+      "path": "skills/system-design-verify/SKILL.md",
+      "format": "skill",
+      "field": "metadata.version"
+    },
+    {
       "path": ".antigravity-plugin/plugin.json",
       "format": "json",
       "field": "version"

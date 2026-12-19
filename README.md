@@ -11,8 +11,12 @@ Standalone, cross-agent skills for requirements discovery, domain modeling, arch
 | `system-design-review` | Review requirements and architectural quality in separate passes, with evidence, calibrated findings and explicit assessments. |
 | `system-design-plan` | Produce an implementation handoff with exact file responsibilities, interfaces, tasks, TDD instructions and acceptance checks. |
 | `system-design-microservices` | Evaluate service boundaries, ownership, consistency and failure recovery as a review/planning specialization. |
+| [system-design-execute](skills/system-design-execute/SKILL.md) | Implement a plan inline with Git, Bash, TDD and a resumable ledger. |
+| [system-design-verify](skills/system-design-verify/SKILL.md) | Coordinate two independent GitHub reviewers and check the round using Python 3. |
 
-The skills ask questions, inspect code and design, and write architecture documents. They do not implement application changes or run the inspected application's tests, builds, services, migrations or database queries.
+Example: “Execute docs/plan.md in my topic branch, push to owner/repo, open a PR against main, publish both reviews and reply after each fix until clean.” Requires a capable agent host, authorized GitHub access and both reviewer models. These skills run within an agent session. No background service is installed. See [implementation plan](docs/execution-plan.md).
+
+The original five design skills ask questions, inspect code and design, and write architecture documents. They do not implement application changes or run the inspected application's tests, builds, services, migrations or database queries.
 
 ## Install
 
@@ -36,7 +40,7 @@ gemini extensions install https://github.com/JanPer1389/system-design-skill
 
 Native assets are also provided for Cursor, OpenCode, Pi, Kimi, Hermes, Muse and additional compatible hosts. See [installation, updates and removal](docs/installation.md) and the [compatibility matrix](docs/compatibility.md) for exact mechanisms and verification limits. Hooks and JavaScript adapters require Node; maintenance tools use Python's standard library. No additional skill package or MCP server is required.
 
-For direct skill installation, place all five folders inside `skills/` together in your agent's supported skills directory. Keep them as siblings: shared instructions live under `system-design-enter/references/`. Direct installation does not install native startup adapters.
+For direct skill installation, place all seven folders inside `skills/` together in your agent's supported skills directory. Keep them as siblings: shared instructions live under `system-design-enter/references/`. Direct installation does not install native startup adapters.
 
 The agent needs skill loading or file reading, plus a way to discuss questions. A file writer is needed to save documents; without it, the skill returns the document in chat and states it was not saved. The instructions are self-contained and require no other skills. Automatic discovery and exact invocation syntax depend on the host; cross-host model behavior is not certified.
 
@@ -76,7 +80,7 @@ The [reference index](skills/system-design-enter/references/reference-index.md) 
 - [Architecture patterns](skills/system-design-enter/references/architecture-patterns.md).
 - [Review methodology](skills/system-design-enter/references/review-method.md), [question rounds](skills/system-design-enter/references/question-rounds.md), and [planning methodology](skills/system-design-enter/references/planning-method.md).
 
-All five skills make defensible technical choices for the user, including material SDK/framework/tooling improvements, without requiring an IT background. Current tooling and tentative technology suggestions are evaluated rather than automatically accepted. Recommendations explain the project benefit and transition cost; changing product claims require official-source verification when available. See [stack assessment](skills/system-design-enter/references/stack-assessment.md).
+All seven skills make defensible technical choices for the user, including material SDK/framework/tooling improvements, without requiring an IT background. Current tooling and tentative technology suggestions are evaluated rather than automatically accepted. Recommendations explain the project benefit and transition cost; changing product claims require official-source verification when available. See [stack assessment](skills/system-design-enter/references/stack-assessment.md).
 
 Diagrams use Mermaid inside Markdown when requested, when substantial work benefits from a visual explanation, or for a prompt-only design once enough facts exist. Current evidence and proposals stay distinct; unchanged diagrams are not repeated in every reply. See [diagram guidance](skills/system-design-enter/references/diagrams.md).
 
@@ -103,7 +107,7 @@ system-design-skill/
 ├── hooks/                      Host session-start hooks
 ├── integrations/               Shared bootstrap implementation
 ├── scripts/                    Packaging, validation and version maintenance
-├── skills/                     Five skills and shared references
+├── skills/                     Seven skills and shared references
 ├── tests/                      Infrastructure tests and behavioral fixtures
 ├── AGENTS.md
 ├── GEMINI.md
@@ -117,7 +121,7 @@ See [development](docs/development.md) for package checks and [verification scop
 
 ## Versioning and releases
 
-The current release is recorded in [VERSION](VERSION). All five skills and native manifests carry synchronized versions. Their locations are declared in [.version-bump.json](.version-bump.json); release history is kept in [RELEASE-NOTES.md](RELEASE-NOTES.md).
+The current release is recorded in [VERSION](VERSION). All seven skills and native manifests carry synchronized versions. Their locations are declared in [.version-bump.json](.version-bump.json); release history is kept in [RELEASE-NOTES.md](RELEASE-NOTES.md).
 
 Maintainers can run the following commands from any directory with Python 3.10+ and no additional libraries:
 
@@ -139,4 +143,4 @@ For a release, update the version, add release notes, run both checks, then comm
 
 ## Frontend architecture
 
-All five skills prefer [Feature-Sliced Design](skills/system-design-enter/references/frontend/architecture.md) for frontend work. Ask for a [static conformance review or staged migration](skills/system-design-enter/references/frontend/assessment.md). Established alternatives can be retained with reasons. Backend-only tasks skip this workflow.
+All seven skills prefer [Feature-Sliced Design](skills/system-design-enter/references/frontend/architecture.md) for frontend work. Ask for a [static conformance review or staged migration](skills/system-design-enter/references/frontend/assessment.md). Established alternatives can be retained with reasons. Backend-only tasks skip this workflow.

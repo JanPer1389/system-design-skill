@@ -9,7 +9,7 @@ def register(ctx):
     if root is None:
         raise RuntimeError("System Design skills are missing; reinstall the complete package")
     refs = root / "skills/system-design-enter/references"
-    bootstrap = ("[system-design bootstrap v1]\nUse System Design only for architecture requests. "
+    bootstrap = ("[system-design bootstrap v1]\nUse System Design for architecture, explicit plan execution and dual PR review requests. "
                  "Load the requested skill or system-design-enter; do not restart routing.\n"
                  f"Installed skills root: {root / 'skills'}\n\n" +
                  (refs / "policies.md").read_text(encoding="utf-8") + "\n\n" +

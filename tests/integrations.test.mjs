@@ -65,12 +65,12 @@ test('OpenCode V1 discovery is idempotent and request injection survives fresh h
   }
 });
 
-test('OpenCode V2 registers five skills and covers context, compaction and generate', async () => {
+test('OpenCode V2 registers seven skills and covers context, compaction and generate', async () => {
   const mod = (await import('../.opencode/plugins/system-design.js')).default;
   const skills = [], hooks = {};
   await mod.setup({skill:{transform: async cb => cb({add:s=>skills.push(s)})},
                    session:{hook:async (name,cb)=>{hooks[name]=cb;}}});
-  assert.equal(skills.length,5);
+  assert.equal(skills.length,7);
   for(const s of skills) assert.ok(readFileSync(s.path,'utf8').includes(s.name));
   for (const name of ['context','compaction','generate']) {
     const event = {messages:[{role:'user',content:[{type:'text',text:'plan'}]}]};

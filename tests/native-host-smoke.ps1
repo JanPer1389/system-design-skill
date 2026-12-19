@@ -26,7 +26,7 @@ try {
     Invoke-Checked 'codex' @('plugin','add',$pluginSelector,'--json')
     Invoke-Checked 'codex' @('plugin','add',$pluginSelector,'--json')
     $codexSkills = @(Get-ChildItem -LiteralPath $env:CODEX_HOME -Recurse -Filter SKILL.md)
-    if ($codexSkills.Count -lt 5) { throw 'Codex installed skill payload was not found' }
+    if ($codexSkills.Count -lt 7) { throw 'Codex installed skill payload was not found' }
     $review = $codexSkills | Where-Object { $_.Directory.Name -eq 'system-design-review' } | Select-Object -First 1
     $policies = Join-Path $review.Directory.Parent.FullName 'system-design-enter/references/policies.md'
     if (-not (Test-Path -LiteralPath $policies)) { throw 'Codex shared policies missing after install' }
@@ -36,10 +36,10 @@ try {
     Invoke-Checked 'claude' @('plugin','install',$pluginSelector)
     Invoke-Checked 'claude' @('plugin','install',$pluginSelector)
     $claudeSkills = @(Get-ChildItem -LiteralPath $env:CLAUDE_CONFIG_DIR -Recurse -Filter SKILL.md)
-    if ($claudeSkills.Count -lt 5) { throw 'Claude installed skill payload was not found' }
+    if ($claudeSkills.Count -lt 7) { throw 'Claude installed skill payload was not found' }
     Invoke-Checked 'claude' @('plugin','uninstall',$pluginSelector)
     Invoke-Checked 'claude' @('plugin','marketplace','remove',$marketplace)
-    Write-Output 'PASS: isolated Codex and Claude install/reinstall/remove, five skills and policies'
+    Write-Output 'PASS: isolated Codex and Claude install/reinstall/remove, seven skills and policies'
 } finally {
     $env:CODEX_HOME = $codexBefore
     $env:CLAUDE_CONFIG_DIR = $claudeBefore

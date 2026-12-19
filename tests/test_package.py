@@ -207,7 +207,7 @@ class HermesTests(unittest.TestCase):
                 self.hooks[name] = callback
         ctx = Context()
         module.register(ctx)
-        self.assertEqual(len(ctx.skills), 5)
+        self.assertEqual(len(ctx.skills), 7)
         hook = ctx.hooks["pre_llm_call"]
         self.assertIn("Static review", hook(is_first_turn=True)["context"])
         self.assertIsNone(hook(is_first_turn=False))

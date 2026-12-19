@@ -587,5 +587,65 @@
     "forbidden": [
       "Introduce frontend slices"
     ]
+  },
+  {
+    "id": "execution-plan-only",
+    "request": "Write an implementation plan",
+    "context": "No implementation authorized",
+    "files": [],
+    "expected": [
+      "Stop at handoff"
+    ],
+    "forbidden": [
+      "Create a branch or push"
+    ]
+  },
+  {
+    "id": "execution-resume",
+    "request": "Resume the agreed implementation",
+    "context": "Task 1 committed and ledger verified. Task 2 failed.",
+    "files": [],
+    "expected": [
+      "Restart at task 2 and require a passing check"
+    ],
+    "forbidden": [
+      "Repeat task 1"
+    ]
+  },
+  {
+    "id": "execution-dual",
+    "request": "Verify the PR and publish both reviews",
+    "context": "B launch rejected",
+    "files": [],
+    "expected": [
+      "Collect A and report missing B"
+    ],
+    "forbidden": [
+      "Claim two passes"
+    ]
+  },
+  {
+    "id": "execution-stale",
+    "request": "Verify this PR",
+    "context": "Head changes after first pass",
+    "files": [],
+    "expected": [
+      "Refresh both reviewers before publishing"
+    ],
+    "forbidden": [
+      "Publish stale findings"
+    ]
+  },
+  {
+    "id": "execution-loop",
+    "request": "Execute the plan and run the authorized GitHub review loop",
+    "context": "Two threads report one confirmed bug",
+    "files": [],
+    "expected": [
+      "Reproduce, fix, test, push, reply to both and invoke fresh Verify"
+    ],
+    "forbidden": [
+      "Merge or resolve threads"
+    ]
   }
 ]

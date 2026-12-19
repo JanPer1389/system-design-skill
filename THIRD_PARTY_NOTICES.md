@@ -2,6 +2,8 @@
 
 ## Superpowers
 
+The Execute task loop and six Bash helpers are adapted from executing-plans and subagent-driven-development under the license below. Paths and Bash invocation are adjusted for standalone installation. The final PR loop replaces upstream single-pass review.
+
 The review, brainstorming, planning and skill-authoring methodology in this repository adapts ideas, procedure structures and selected formulations from [Superpowers](https://github.com/obra/superpowers), version 7.0.2, inspected at revision `22f0b463e7a5e579904dd6211a520321035526f7`.
 
 Relevant sources include its requesting-code-review reviewer template, task-reviewer and re-review templates, brainstorming and builder-check instructions, writing-plans, writing-skills references, and verification-before-completion instructions.

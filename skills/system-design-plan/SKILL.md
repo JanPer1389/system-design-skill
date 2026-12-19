@@ -2,7 +2,7 @@
 name: system-design-plan
 description: Use when the user requests a detailed implementation plan or architecture handoff for another engineer or agent.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Write a system implementation plan
@@ -36,3 +36,7 @@ For frontend scope read [FSD](../system-design-enter/references/frontend/archite
 ## Technical judgment and presentation
 
 Apply the shared agent-owned decision and diagram policies. Use [stack assessment](../system-design-enter/references/stack-assessment.md) for material architecture/tooling choices and [diagram guidance](../system-design-enter/references/diagrams.md) when a drawing is requested, substantial work benefits from one, or a prompt-only model has enough facts. Choose technical details yourself; explain product consequences without asking the user to select technologies. Preserve binding constraints, not unexamined suggestions. Keep this operation's scope and nonimplementation limits.
+
+## Execution handoff
+
+For executable handoffs use unique literal headings ## Task 1: Title, ## Task 2: Title even in translated plans. Include Spec, Global Constraints, Interfaces, Review Focus, Expected: observations, scoped commit steps and one final test command per task. Only an explicit implementation request activates system-design-execute.

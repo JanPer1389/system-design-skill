@@ -79,4 +79,4 @@ python scripts/package.py pack --output ../system-design.zip
 
 The local-source manager preserves unowned files and refuses changed managed files, collisions, linked paths and traversal. Use one writer at a time. Process I/O failures are rolled back; power-loss/kill recovery is not a transaction guarantee. Archives contain the complete package and may be extracted elsewhere before validation.
 
-To install skills directly without a plugin loader, place all five `skills/system-design-*` folders together in the agent's supported skills directory. Relative shared-reference paths require those sibling folders. Direct skill installs have no automatic startup hook.
+To install skills directly without a plugin loader, place all seven `skills/system-design-*` folders together in the agent's supported skills directory. Relative shared-reference paths require those sibling folders. Direct skill installs have no automatic startup hook.

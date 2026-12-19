@@ -1,6 +1,6 @@
 # Host action mapping
 
-The actual exposed tool list is authoritative. Names below describe known contracts, not tools to invent. These actions do not expand shared-policy permissions. Use shell only for file reading/search and relevant read-only Git metadata, never for application execution in review. Write only the requested architecture artifacts.
+The actual exposed tool list is authoritative. Names below describe known contracts, not tools to invent. These actions do not expand shared-policy permissions. For the five design operations use shell only for file reading/search and relevant read-only Git metadata, never for application execution in review. Write only the requested architecture artifacts.
 
 | Action | Claude / compatible hosts | Codex | Gemini | OpenCode V1 / V2 | Pi | Kimi | Hermes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20,5 +20,9 @@ Cursor, Antigravity, Devin, Muse, Factory Droid, Qwen and Copilot use their actu
 | system-design:review | system-design-review |
 | system-design:plan | system-design-plan |
 | system-design:microservices | system-design-microservices |
+| system-design:execute | system-design-execute |
+| system-design:verify | system-design-verify |
 
 Codex explicit syntax is `$system-design-enter` and its four siblings. Pi explicit syntax is `/skill:system-design-enter`. Claude plugin installation qualifies the portable IDs with `system-design:`, for example `/system-design:system-design-review`; direct skill installation uses the host's discovered bare ID. Other loaders use their actual invocation syntax. Conceptual colon names are documentation labels, not promised aliases on every host. Sibling locations are `../../<portable-ID>/SKILL.md` from this references directory.
+
+Execution requires Git and Bash. Verification requires Python 3, two independent agent contexts and access to the PR. Prefer GitHub connector then authenticated gh. Portable IDs: system-design-execute and system-design-verify. Report missing capabilities instead of simulating them.

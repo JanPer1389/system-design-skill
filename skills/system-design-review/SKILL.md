@@ -2,7 +2,7 @@
 name: system-design-review
 description: Use when assessing a proposed system design, partial implementation, existing application architecture or changes to architectural contracts.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Review system architecture

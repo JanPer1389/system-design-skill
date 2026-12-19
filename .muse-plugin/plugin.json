@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "system-design",
   "displayName": "System Design",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Architecture discussion, static reviews and detailed implementation plans",
   "compat": {
     "source": "native",
@@ -29,6 +29,14 @@
       {
         "id": "system-design-microservices",
         "path": "skills/system-design-microservices/SKILL.md"
+      },
+      {
+        "id": "system-design-execute",
+        "path": "skills/system-design-execute/SKILL.md"
+      },
+      {
+        "id": "system-design-verify",
+        "path": "skills/system-design-verify/SKILL.md"
       }
     ],
     "commands": [],

@@ -26,6 +26,6 @@ Version requirements are unknown unless stated. Native installation tests, mock 
 
 The [shared host mapping](../skills/system-design-enter/references/host-tools.md) maps loading, file reading/search, questions and document writing. Actual exposed tool names take precedence. Unsupported essential capabilities are reported rather than replaced with invented tools.
 
-Every integration uses the same shared policies and five skill bodies. Native startup adapters load policies from the installed package. Skills also link to those policies for direct invocation. Python/Node validators do not establish that a model will always select or obey a skill. The [behavior protocol](../tests/behavioral-protocol.md) and raw fixtures remain available for separately authorized model evaluation.
+Every integration uses the same shared policies and seven skill bodies. Native startup adapters load policies from the installed package. Skills also link to those policies for direct invocation. Python/Node validators do not establish that a model will always select or obey a skill. The [behavior protocol](../tests/behavioral-protocol.md) and raw fixtures remain available for separately authorized model evaluation.
 
 Updates and removals use the host's own manager. Git-backed installers may cache a resolved revision; refresh/reinstall if restarting does not pick up the changed source. Do not delete a user's global configuration or unrelated plugins to clear a cache.

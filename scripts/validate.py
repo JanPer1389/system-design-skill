@@ -5,7 +5,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-IDS = {"system-design-" + mode for mode in ("enter", "brainstorm", "review", "plan", "microservices")}
+IDS = {"system-design-" + mode for mode in ("enter", "brainstorm", "review", "plan", "microservices", "execute", "verify")}
 
 
 def validate(root=ROOT):
@@ -20,7 +20,7 @@ def validate(root=ROOT):
     check(set(inventory) == actual, f"inventory mismatch: {sorted(set(inventory) ^ actual)}")
     package = json.loads((root / "package.json").read_text(encoding="utf-8"))
     skills = list((root / "skills").glob("*/SKILL.md"))
-    check({s.parent.name for s in skills} == IDS, "expected exactly five skill IDs")
+    check({s.parent.name for s in skills} == IDS, "expected exactly seven skill IDs")
     for file in skills:
         text = file.read_text(encoding="utf-8")
         match = re.match(r"\A---\nname: ([a-z0-9]+(?:-[a-z0-9]+)*)\ndescription: ([^\n]+)\n(?:metadata:\n  version: \"[^\n]+\"\n)?---\n", text)
