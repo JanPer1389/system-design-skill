@@ -2,7 +2,7 @@
 name: system-design-microservices
 description: Use when evaluating service decomposition, domain ownership or consistency and failure behavior across service boundaries during review or planning.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Evaluate service decomposition
@@ -30,6 +30,10 @@ This specializes review/plan and keeps their static/nonimplementation boundaries
 Outbox requires a local state-change/publication invariant; Inbox/deduplication requires a duplicate-effect invariant; Saga requires cross-transaction recovery/compensation. Distributed coordination needs an explicit invariant and failure/cost analysis. A broker supplies no business-data atomicity. A Saga-named framework proves neither persistence nor compensation.
 
 Red flags: service per entity, remote hops per technical layer, ambiguous write ownership, unbounded retries without identity, or gRPC/Redis/broker chosen from domain alone. Revisit the affected boundary/mechanism. Do not start services, infrastructure or application code.
+
+## Frontend architecture
+
+For frontend scope read [FSD](../system-design-enter/references/frontend/architecture.md). Map screen → action → API or BFF → service owner. Compare direct calls with aggregation by latency and failure isolation. Describe partial responses, stale state and retry safety. Require independent deployment needs before recommending microfrontends. Never infer one slice per service.
 
 ## Technical judgment and presentation
 

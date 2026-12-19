@@ -2,7 +2,7 @@
 name: system-design-plan
 description: Use when the user requests a detailed implementation plan or architecture handoff for another engineer or agent.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Write a system implementation plan
@@ -28,6 +28,10 @@ Use [domain discovery](../system-design-enter/references/domain-discovery.md) fo
 Show test assertions, exact signatures and essential algorithm excerpts; leave routine bodies to the executor. Red flags: undefined types, invented line numbers, vague testing instructions, commands without expected results or a program transcript disguised as a plan.
 
 Present the substantive plan in the host plan view when available, otherwise in chat: system map, target architecture/stack and rationale, exact tasks/interfaces/checks, acceptance criteria, assumptions, risks and unknowns. A link or short summary alone is not the handoff. Save a matching copy under the shared plan path when permitted; report unsaved status if writing fails. Follow the shared output-limit and user-preference rules. Commands are **unexecuted handoff instructions**. Do not run them, start implementation, change application files/dependencies/infrastructure or ask a redundant execution-method question. Outside brainstorm ask only about a blocking material decision.
+
+## Frontend architecture
+
+For frontend scope read [FSD](../system-design-enter/references/frontend/architecture.md) and [assessment](../system-design-enter/references/frontend/assessment.md). Apply the migration handoff to each affected route. List exact paths, public exports, state and API owners, allowed imports, ordered caller moves, regression checks and rollback. Include a small first slice.
 
 ## Technical judgment and presentation
 

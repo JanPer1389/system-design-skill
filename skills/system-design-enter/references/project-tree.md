@@ -31,3 +31,5 @@ HarborDesk/
 ```
 
 Before proposing a tree: identify domain responsibilities with [domain discovery](domain-discovery.md), decide interaction boundaries with [context relationships](context-relationships.md), and choose a suitable [architecture style](architecture-patterns.md). Show why each proposed directory exists, who may depend on it and where its public contract lives. Existing justified structures take precedence over resemblance to this tree. Do not create empty layers or impose a web layout on desktop/CLI tools. Adapting another project does not rewrite the source specification.
+
+For a frontend example start with frontend/src/pages/booking/ui and shared/api. Extract features/confirm-booking only for shared behavior. See [FSD](frontend/architecture.md).

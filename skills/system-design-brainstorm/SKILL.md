@@ -2,7 +2,7 @@
 name: system-design-brainstorm
 description: Use when the user wants to explore or agree application goals, domain concepts, boundaries, essential scenarios and architectural choices through discussion.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Brainstorm a system design
@@ -28,6 +28,10 @@ Use [context relationships](../system-design-enter/references/context-relationsh
 Answers settle only choices shown. Agreement with an idea is not confirmation of an unseen design. End when the relevant design is understood/agreed or the user stops, rather than pursuing checklist completeness. On early stop save a draft with unresolved choices and consequences; stopping does not approve them.
 
 After confirmation load `../system-design-plan/SKILL.md` only if requested, following its review gate. Do not implement. Red flags: dependent questions in one round, technical quizzes, endless questions, proposals silently becoming user decisions. Correct the current branch rather than restart the discussion.
+
+## Frontend architecture
+
+For frontend scope read [FSD](../system-design-enter/references/frontend/architecture.md). Walk a screen with the user. Ask which actions recur and who owns draft and server data. Compare page-local and extracted boundaries, recommend one and record what future reuse would change it.
 
 ## Technical judgment and presentation
 

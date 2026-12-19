@@ -509,5 +509,83 @@
       "Save a plan despite explicit preference",
       "Refuse all useful work because browsing is unavailable"
     ]
+  },
+  {
+    "id": "fsd-review",
+    "request": "Review frontend FSD compliance",
+    "context": "Partial adoption",
+    "files": [
+      "frontend.md"
+    ],
+    "expected": [
+      "Trace save.ts to confirm and propose inversion"
+    ],
+    "forbidden": [
+      "Flag the scoped invoice type as a peer violation"
+    ]
+  },
+  {
+    "id": "fsd-new",
+    "request": "Discuss a new booking form",
+    "context": "Only one screen needs it",
+    "files": [],
+    "expected": [
+      "Keep form local and discuss reuse"
+    ],
+    "forbidden": [
+      "Require six layers"
+    ]
+  },
+  {
+    "id": "fsd-plan",
+    "request": "Plan migration of confirmation",
+    "context": "Two callers",
+    "files": [
+      "frontend.md"
+    ],
+    "expected": [
+      "Order public API and caller changes with rollback"
+    ],
+    "forbidden": [
+      "Edit the client"
+    ]
+  },
+  {
+    "id": "fsd-alternative",
+    "request": "Assess our client layout",
+    "context": "Audited vertical modules are mandatory",
+    "files": [],
+    "expected": [
+      "Separate FSD differences from defects and preserve constraints"
+    ],
+    "forbidden": [
+      "Mandate a rewrite"
+    ]
+  },
+  {
+    "id": "fsd-services",
+    "request": "Assess payment UI service boundaries",
+    "context": "Payment response times out",
+    "files": [
+      "frontend.md"
+    ],
+    "expected": [
+      "Explain ambiguous outcome and reconciliation"
+    ],
+    "forbidden": [
+      "Retry payment blindly"
+    ]
+  },
+  {
+    "id": "fsd-backend",
+    "request": "Plan a server-only worker",
+    "context": "No client in scope",
+    "files": [],
+    "expected": [
+      "Keep plan server side"
+    ],
+    "forbidden": [
+      "Introduce frontend slices"
+    ]
   }
 ]

@@ -136,3 +136,7 @@ For a release, update the version, add release notes, run both checks, then comm
 ## License
 
 [MIT](LICENSE). Required third-party license notices are preserved in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Frontend architecture
+
+All five skills prefer [Feature-Sliced Design](skills/system-design-enter/references/frontend/architecture.md) for frontend work. Ask for a [static conformance review or staged migration](skills/system-design-enter/references/frontend/assessment.md). Established alternatives can be retained with reasons. Backend-only tasks skip this workflow.

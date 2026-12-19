@@ -2,7 +2,7 @@
 name: system-design-review
 description: Use when assessing a proposed system design, partial implementation, existing application architecture or changes to architectural contracts.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Review system architecture
@@ -31,6 +31,10 @@ Use [domain discovery](../system-design-enter/references/domain-discovery.md) fo
 Without code assess requirements/design and state implementation absence. Re-review verdicts every prior finding and checks changes for named new risks; it does not repeat the entire audit. Red flags: unsupported all-clear, pattern-by-name, speculative Critical findings or a static risk called reproduced. Return to the evidence phase.
 
 A review-only request stops here. For authorized review ? plan carry this artifact into `../system-design-plan/SKILL.md` without another permission question or routing loop. Correction options are not an implementation task list.
+
+## Frontend architecture
+
+For frontend scope read [FSD](../system-design-enter/references/frontend/architecture.md) and [assessment](../system-design-enter/references/frontend/assessment.md). Apply the assessment matrix to actual edges or proposed contracts. Give a scoped verdict, evidence, impact, minimal correction and recheck per finding. On re-review retrace changed consumers.
 
 ## Technical judgment and presentation
 

@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.5.0
+
+- Added frontend routing, Pages First design, static FSD review, migration handoffs and service integration analysis.
+
 ## 0.4.0 — 2026-11-08
 
 - Added agent-owned stack/tooling assessment across all five skills, with evidence, official-source checks and migration trade-offs for nontechnical users.
